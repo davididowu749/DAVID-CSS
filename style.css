@@ -1,0 +1,29 @@
+body{
+    padding: 0;
+    margin: 0;
+}
+
+
+.container{
+    background-color: indianred;
+    width: 600px;
+    height: 400px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    /* Centering Horizontally */
+    justify-content: center;
+}
+    /* Align Items (Vertical Alignment) */
+    /* align-items: center;
+}
+
+.box{
+    background-color: lightgreen;
+flex-grow: 1;
+}
+/* The :nth-child() is a powerful CSS pseudo-class used to select one or more elements based on their position among a group of siblings. */
+.box:nth-child(even){
+    flex-grow: 2;
+    background-color: aqua;
+} 
